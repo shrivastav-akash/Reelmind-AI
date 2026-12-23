@@ -6,7 +6,7 @@ Upload a draft Reel and a topic. ReelMind measures your video, sends a [TinyFish
 
 Built by **Team Ctrl Alt Fin** for **Swim with TinyFish** (Presidency University, Bengaluru, 30 Oct 2026).
 
-> **Status: planning.** This repo holds the product and technical docs. The code is built during the finale on 30 Oct 2026. The setup commands below describe the planned layout and will work once the code lands.
+> **Status: working hackathon build.** The draft analyser (V1) and the creator tools (V2) are both in `main`. It runs locally; there is no hosted version.
 
 ---
 
@@ -24,6 +24,13 @@ Built by **Team Ctrl Alt Fin** for **Swim with TinyFish** (Presidency University
 4. **You get one card:** **Observed → Evidence → Hypothesis → Experiment**, with links to the outlier Reels and a Cut A vs Cut B plan.
 
 We never promise virality. You get a test to run, and it says which evidence it rests on.
+
+### Also in the app (V2)
+
+- **Creator Analysis:** paste a handle or profile URL for a report on hooks, hashtags, audio, captions, posting rhythm and covers across their recent Reels.
+- **Reel Analysis:** paste a Reel URL to compare it with its creator's usual results.
+- **Niche Pulse:** enter 1–3 keywords to see what's working now and what changed since the last run.
+- **My Studio:** sign up with your Instagram URL for your own report and an assistant that answers from it, with citations.
 
 ## How TinyFish powers it: Niche Scout
 
@@ -79,7 +86,7 @@ _Illustrative example of the format, not real data:_
 | Research | TinyFish Fetch, Agent and Search |
 | Video | ffmpeg, PySceneDetect, faster-whisper |
 | LLM + vision | Google Gemini (`gemini-3.8-flash`, fallback `gemini-3.5-flash-lite`) via `google-genai` |
-| Storage | JSON files and a URL-keyed cache (no database) |
+| Storage | JSON files and a URL-keyed cache; SQLite for accounts |
 
 ## Getting started
 
@@ -159,8 +166,8 @@ scripts/     setup helpers and live TinyFish / Gemini test scripts
 
 ## Roadmap
 
-- **Now:** one flow, from draft + topic to one cited experiment.
-- **Next:** log your Cut A/B results against your own baseline, accounts and saved analyses, more signals.
+- **Now:** draft, creator, Reel and niche analysis, plus accounts with a cited assistant.
+- **Next:** log your Cut A/B results against your own baseline, more signals.
 - **Later:** official APIs with creator consent, YouTube Shorts and TikTok, a team plan for freelance editors.
 
 ## Team
