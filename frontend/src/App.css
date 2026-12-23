@@ -312,7 +312,7 @@ td.hook { min-width: 170px; max-width: 290px; line-height: 1.45; }
 .studio-page { max-width: 1450px; }
 .studio-header { display: flex; align-items: center; justify-content: space-between; gap: 20px; margin: 8px 0 20px; padding: 22px; border: 1px solid #e1e5ef; border-radius: 19px; background: linear-gradient(110deg, #fff 70%, #eef0ff); box-shadow: var(--shadow-card); }
 .studio-header .muted { margin: 0 0 4px; font-size: 11px; font-weight: 680; }
-.studio-header h1 { margin: 0 0 7px; font-size: 27px; }
+.studio-header h1 { margin: 0 0 7px; font-size: 27px; overflow-wrap: anywhere; }
 .studio-header a { font-size: 12px; font-weight: 650; }
 .assistant-panel { margin-top: 18px; }
 .assistant-panel > header p { margin-top: 5px; font-size: 12px; }
