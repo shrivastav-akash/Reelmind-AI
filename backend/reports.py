@@ -66,7 +66,7 @@ _STEPS = {
 INSIGHT_LINES = {
     "llm": "{n} insight(s) passed every grounding check",
     "llm_retry": "{n} insight(s) passed the grounding checks on the second try",
-    "template": "Gemini's answers didn't pass the grounding checks, so these are rule-based insights",
+    "template": "Gemini was unavailable or its answers didn't pass the grounding checks, so these are rule-based insights",
     "insufficient_evidence": "Not enough readable Reels to back an insight; showing the numbers only",
 }
 

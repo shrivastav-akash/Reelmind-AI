@@ -3,7 +3,7 @@ import ExampleCard from './ExampleCard'
 const SOURCE = {
   llm: 'Written by Gemini and checked against the measurements and examples.',
   llm_retry: 'Written by Gemini on its second try, then checked against the measurements and examples.',
-  template: "Gemini's answers didn't pass the checks, so this is a rule-based suggestion from your measurements.",
+  template: "Gemini was unavailable or its answers didn't pass the checks, so this is a rule-based suggestion from your measurements.",
 }
 
 // The experiment card. Rendered only when at least one suggestion passed the grounding checks.

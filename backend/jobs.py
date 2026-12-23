@@ -168,7 +168,7 @@ async def run_job(job_id: str) -> Job:
             emit("llm", "info", {
                 "llm": f"{n} suggestion(s) passed every grounding check",
                 "llm_retry": f"{n} suggestion(s) passed the grounding checks on the second try",
-                "template": "Gemini's answers didn't pass the grounding checks, so this is a rule-based suggestion",
+                "template": "Gemini was unavailable or its answers didn't pass the grounding checks, so this is a rule-based suggestion",
                 "insufficient_evidence": "Not enough public examples to back a suggestion; showing the measurements only",
             }[job.recommendation.source])
         job.status = "failed" if job.error else "done"
