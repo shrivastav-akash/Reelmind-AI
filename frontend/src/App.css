@@ -66,13 +66,15 @@
 .home-secondary { border: 1px solid rgb(255 255 255 / 25%); background: transparent; color: #fff; }
 .home-secondary:hover { background: rgb(255 255 255 / 9%); }
 .home-visual { position: relative; min-height: 300px; display: grid; place-items: center; perspective: 1000px; }
-.signal-board { position: relative; width: min(100%, 440px); height: 270px; transform: rotate(-3deg); }
+.signal-board { position: relative; width: min(100%, 440px); height: 335px; transform: rotate(-3deg); }
 .signal-sheet { position: absolute; width: 72%; min-height: 166px; padding: 18px; border: 1px solid rgb(255 255 255 / 18%); border-radius: 18px; background: #fff; color: var(--ink); box-shadow: 0 22px 48px rgb(0 0 0 / 20%); }
-.signal-sheet.main { top: 45px; left: 12%; z-index: 2; }
-.signal-sheet.back { top: 18px; right: -1%; width: 61%; min-height: 190px; transform: rotate(8deg); background: #d9e0ff; }
+/* Offsets leave each sheet's label row uncovered by the next one. */
+.signal-sheet.main { top: 52px; left: 8%; z-index: 2; }
+.signal-sheet.back { top: 0; right: -1%; width: 61%; min-height: 190px; transform: rotate(4deg); background: #d9e0ff; }
 .signal-sheet.front { bottom: 0; left: 2%; width: 56%; min-height: 111px; transform: rotate(-5deg); background: #f47755; color: white; }
 .signal-sheet-label { display: flex; align-items: center; justify-content: space-between; color: #7d8798; font-size: 10px; font-weight: 720; }
 .signal-sheet-label span:last-child { color: var(--blue); }
+.signal-sheet.front .signal-sheet-label span { color: var(--ink); }
 .signal-lines { display: grid; gap: 7px; margin-top: 17px; }
 .signal-lines i { display: block; height: 6px; border-radius: 7px; background: #edf0f6; }
 .signal-lines i:nth-child(1) { width: 78%; background: #a8b2ff; }
@@ -383,10 +385,10 @@ td.hook { min-width: 170px; max-width: 290px; line-height: 1.45; }
   .home-hero h1 { max-width: 12ch; font-size: clamp(39px, 12vw, 53px); }
   .home-intro { margin-bottom: 20px; font-size: 14px; }
   .home-visual { min-height: 215px; margin-top: 5px; }
-  .signal-board { width: min(100%, 380px); height: 208px; transform: scale(.88) rotate(-3deg); }
+  .signal-board { width: min(100%, 380px); height: 295px; transform: scale(.88) rotate(-3deg); }
   .signal-sheet { min-height: 143px; padding: 14px; }
-  .signal-sheet.main { top: 34px; }
-  .signal-sheet.back { top: 9px; }
+  .signal-sheet.main { top: 46px; }
+  .signal-sheet.back { width: 72%; }
   .signal-sheet.front { min-height: 92px; }
   .home-proof { font-size: 10px; }
   .home-tools { margin-top: 34px; }
