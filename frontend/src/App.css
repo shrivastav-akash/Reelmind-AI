@@ -348,14 +348,16 @@ td.hook { min-width: 170px; max-width: 290px; line-height: 1.45; }
   .brand-lockup { flex: 0 0 auto; gap: 8px; padding: 2px; }
   .brand-symbol { width: 27px; height: 27px; border-radius: 9px; }
   .brand-word { font-size: 18px; }
-  .sidebar-label, .evidence-note, .logout-link { display: none; }
+  .sidebar-label, .evidence-note { display: none; }
   .tool-nav { flex: 1 1 auto; min-width: 0; display: flex; gap: 3px; overflow-x: auto; margin-left: auto; scrollbar-width: thin; }
-  .tool-link { flex: 0 0 auto; min-height: 38px; gap: 0; padding: 0 9px; }
+  .tool-link { flex: 0 0 auto; width: auto; min-height: 38px; gap: 0; padding: 0 7px; }
   .tool-symbol, .tool-copy small, .tool-current { display: none; }
   .tool-copy strong { font-size: 10px; white-space: nowrap; }
   .sidebar-foot { display: block; flex: 0 0 auto; margin: 0; }
   .account-actions { display: flex; align-items: center; padding: 0; border: 0; }
   .account-link { width: auto; padding: 2px; }
+  .account-copy { max-width: 100px; }
+  .logout-link { min-height: 44px; margin-left: 0; white-space: nowrap; }
   .workspace-bar { height: 48px; padding: 0 16px; }
   .workspace-crumb { display: flex; }
   .workspace-content { padding-right: 22px; padding-left: 22px; }
@@ -363,6 +365,12 @@ td.hook { min-width: 170px; max-width: 290px; line-height: 1.45; }
   .report-side { grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: start; }
 }
 @media (max-width: 650px) {
+  /* Tools get their own row: all four don't fit beside the logo. */
+  .sidebar { flex-wrap: wrap; }
+  .sidebar-foot { margin-left: auto; }
+  .tool-nav { order: 1; flex-basis: 100%; display: grid; grid-template-columns: repeat(4, auto); }
+  .tool-link { justify-content: center; min-height: 44px; padding: 0 4px; }
+  .tool-copy strong { font-size: 11px; }
   .workspace-bar { height: 42px; padding: 0 14px; }
   .workspace-crumb { display: none; }
   .account-copy { display: none; }
